@@ -1,0 +1,7 @@
+/.DS_Store
+/.env
+/teste_conexao.py
+/uv.lock
+/.venv/
+/__pycache__/
+*.pyc
